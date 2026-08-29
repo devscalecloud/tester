@@ -1,0 +1,12 @@
+name: My First workflow
+on: workflow_dispatch
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Greeting to my students
+        run: echo "Hello Students, Welcome to GitHub Actions!"
+
+      - name: Print Goodbye to my students
+        run: echo "Goodbye Students, See you next time!"
